@@ -59,8 +59,6 @@ function populateLevelsList() {
 }
 
 function startGame(levelIndex) {
-    stopMenuBackground();
-    
     // Always clean up current level before starting
     if (level < platforms.length) {
         platforms[level].forEach(platform => {
