@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Game - Tutorial Navigation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: rgba(255,255,255,0.9);
+            font-size: 20px;
+            margin-bottom: 50px;
+        }
+        
+        .tutorial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .step-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        
+        .step-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .step-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .step-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .step-description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .step-features {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .step-features li {
+            color: #555;
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .step-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        
+        .btn-launch {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 15px;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+        
+        .btn-launch:hover {
+            opacity: 0.9;
+        }
+        
+        .info-section {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-top: 40px;
+        }
+        
+        .info-section h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .info-section p, .info-section ul {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        
+        .info-section ul {
+            padding-left: 30px;
+        }
+        
+        .controls-box {
+            background: #f5f5f5;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+        
+        .controls-box h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .controls-box ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .controls-box li {
+            padding: 8px 0;
+            color: #555;
+        }
+        
+        .controls-box kbd {
+            background: #333;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-family: monospace;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐔 Chicken Game Tutorial</h1>
+        <p class="subtitle">Build a complete platformer game step by step!</p>
+        
+        <div class="tutorial-grid">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <div class="step-title">Basic HTML Structure</div>
+                <div class="step-description">Start with the foundation - HTML layout and elements.</div>
+                <ul class="step-features">
+                    <li>HTML setup</li>
+                    <li>Game container</li>
+                    <li>Play button</li>
+                </ul>
+                <a href="step-01-basic-html/index.html" class="btn-launch">Launch Step 1</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <div class="step-title">Styled Container</div>
+                <div class="step-description">Add beautiful CSS styling with sky and ground gradient.</div>
+                <ul class="step-features">
+                    <li>CSS gradients</li>
+                    <li>Styling buttons</li>
+                    <li>Game layout</li>
+                </ul>
+                <a href="step-02-styled-container/index.html" class="btn-launch">Launch Step 2</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <div class="step-title">Add Player Character</div>
+                <div class="step-description">Create the player and set up the game loop.</div>
+                <ul class="step-features">
+                    <li>Player variables</li>
+                    <li>Game loop basics</li>
+                    <li>Positioning</li>
+                </ul>
+                <a href="step-03-add-player/index.html" class="btn-launch">Launch Step 3</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">4</div>
+                <div class="step-title">Implement Gravity</div>
+                <div class="step-description">Make the player fall realistically with gravity physics.</div>
+                <ul class="step-features">
+                    <li>Gravity simulation</li>
+                    <li>Velocity system</li>
+                    <li>Physics basics</li>
+                </ul>
+                <a href="step-04-gravity/index.html" class="btn-launch">Launch Step 4</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">5</div>
+                <div class="step-title">Add Platforms</div>
+                <div class="step-description">Create platforms and collision detection so the player can land.</div>
+                <ul class="step-features">
+                    <li>Platform creation</li>
+                    <li>Collision detection</li>
+                    <li>Dynamic elements</li>
+                </ul>
+                <a href="step-05-platforms/index.html" class="btn-launch">Launch Step 5</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">6</div>
+                <div class="step-title">Implement Jumping</div>
+                <div class="step-description">Add keyboard controls to let the player jump!</div>
+                <ul class="step-features">
+                    <li>Keyboard input</li>
+                    <li>Jump mechanics</li>
+                    <li>Ground detection</li>
+                </ul>
+                <a href="step-06-jumping/index.html" class="btn-launch">Launch Step 6</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">7</div>
+                <div class="step-title">Horizontal Movement</div>
+                <div class="step-description">Move left and right with keyboard controls.</div>
+                <ul class="step-features">
+                    <li>Left/right movement</li>
+                    <li>Arrow keys & WASD</li>
+                    <li>Smooth controls</li>
+                </ul>
+                <a href="step-07-movement/index.html" class="btn-launch">Launch Step 7</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">8</div>
+                <div class="step-title">Scrolling Camera</div>
+                <div class="step-description">Create a camera that follows the player for a larger world.</div>
+                <ul class="step-features">
+                    <li>Camera system</li>
+                    <li>Viewport scrolling</li>
+                    <li>Larger level</li>
+                </ul>
+                <a href="step-08-camera/index.html" class="btn-launch">Launch Step 8</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">9</div>
+                <div class="step-title">Add Enemy</div>
+                <div class="step-description">Create a patrolling enemy that moves back and forth.</div>
+                <ul class="step-features">
+                    <li>Enemy AI</li>
+                    <li>Patrol behavior</li>
+                    <li>Animation</li>
+                </ul>
+                <a href="step-09-enemy/index.html" class="btn-launch">Launch Step 9</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">10</div>
+                <div class="step-title">Enemy Collision & Lives</div>
+                <div class="step-description">Detect collisions with enemies and implement a lives system.</div>
+                <ul class="step-features">
+                    <li>Collision detection</li>
+                    <li>Lives tracking</li>
+                    <li>Invincibility frames</li>
+                    <li>Game over</li>
+                </ul>
+                <a href="step-10-collision/index.html" class="btn-launch">Launch Step 10</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">11</div>
+                <div class="step-title">Victory Flag</div>
+                <div class="step-description">Add a victory flag at the end and win condition.</div>
+                <ul class="step-features">
+                    <li>Victory flag</li>
+                    <li>Win detection</li>
+                    <li>Score system</li>
+                    <li>Level complete</li>
+                </ul>
+                <a href="step-11-victory-flag/index.html" class="btn-launch">Launch Step 11</a>
+            </div>
+            
+            <div class="step-card">
+                <div class="step-number">12</div>
+                <div class="step-title">Complete Game!</div>
+                <div class="step-description">The fully polished and complete platformer game!</div>
+                <ul class="step-features">
+                    <li>All features</li>
+                    <li>Polish & refinement</li>
+                    <li>Complete gameplay</li>
+                </ul>
+                <a href="step-12-complete/index.html" class="btn-launch">Launch Step 12</a>
+            </div>
+        </div>
+        
+        <div class="info-section">
+            <h2>📚 How to Use This Tutorial</h2>
+            <p>This step-by-step tutorial teaches you to build a complete platformer game from scratch. Each step builds on the previous one, adding new features while keeping the game functional.</p>
+            
+            <h3 style="margin-top: 25px;">Learning Approach:</h3>
+            <ul>
+                <li><strong>Start from Step 1:</strong> Begin at the beginning and work your way through each step in order</li>
+                <li><strong>Test Each Step:</strong> Click the "Launch" button to see and play the game at each stage</li>
+                <li><strong>Read the Code:</strong> Open the HTML, CSS, and JavaScript files to understand how it works</li>
+                <li><strong>Experiment:</strong> Try modifying values like speed, jump height, or platform positions</li>
+                <li><strong>Build Along:</strong> Create your own version by typing the code yourself (don't just copy!)</li>
+            </ul>
+            
+            <div class="controls-box">
+                <h3>🎮 Game Controls</h3>
+                <ul>
+                    <li><kbd>A</kbd> or <kbd>←</kbd> Move Left</li>
+                    <li><kbd>D</kbd> or <kbd>→</kbd> Move Right</li>
+                    <li><kbd>W</kbd> or <kbd>Space</kbd> Jump</li>
+                </ul>
+            </div>
+            
+            <h3 style="margin-top: 25px;">Concepts You'll Learn:</h3>
+            <ul>
+                <li><strong>Game Loops:</strong> Using requestAnimationFrame for smooth animations</li>
+                <li><strong>Physics Simulation:</strong> Gravity, velocity, and acceleration</li>
+                <li><strong>Collision Detection:</strong> Bounding box method for detecting overlaps</li>
+                <li><strong>Camera Systems:</strong> Following the player with a scrolling viewport</li>
+                <li><strong>State Management:</strong> Tracking game state (lives, score, position)</li>
+                <li><strong>Event Handling:</strong> Responding to keyboard input</li>
+                <li><strong>DOM Manipulation:</strong> Creating and positioning elements dynamically</li>
+            </ul>
+            
+            <h3 style="margin-top: 25px;">Tips for Success:</h3>
+            <ul>
+                <li>Take your time - understanding is more important than speed</li>
+                <li>Compare your code with each step's example if something doesn't work</li>
+                <li>Use your browser's Developer Tools (F12) to debug issues</li>
+                <li>Experiment with different values to see how they affect gameplay</li>
+                <li>Once complete, try adding your own features!</li>
+            </ul>
+            
+            <h3 style="margin-top: 25px;">Challenge Ideas (After Completing All Steps):</h3>
+            <ul>
+                <li>Add more enemies with different patrol patterns</li>
+                <li>Create collectible items (coins, power-ups)</li>
+                <li>Implement double-jump ability</li>
+                <li>Add sound effects and background music</li>
+                <li>Create multiple levels</li>
+                <li>Add moving platforms</li>
+                <li>Design your own custom sprites</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

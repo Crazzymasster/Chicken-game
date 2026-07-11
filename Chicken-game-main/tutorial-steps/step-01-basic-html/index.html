@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 1: Basic HTML Structure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="title">Chicken Game - Step 1</h1>
+    
+    <!-- Starting Prompt -->
+    <div id="startPrompt" class="start-prompt">
+        <div class="prompt-content">
+            <h2>Ready to Play?</h2>
+            <button id="playButton">PLAY</button>
+        </div>
+    </div>
+    
+    <!-- Game Container -->
+    <div id="gameContainer" class="game-container hidden">
+        <div class="game-hud">
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="lives">Lives: <span id="lives">3</span></div>
+        </div>
+        <div id="chicken" class="chicken"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
